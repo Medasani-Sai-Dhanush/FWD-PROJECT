@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Admin – Project Control Panel</h2>
+
+<div class="card">
+  <input id="title" placeholder="Project Title">
+  <input id="group" placeholder="Group Name">
+  <input id="deadline" type="date">
+  <input id="milestones" type="number" placeholder="Total Milestones">
+  <button onclick="createProject()">Create Project</button>
+</div>
+
+<div class="card">
+  <h3>All Projects</h3>
+  <ul id="projectList"></ul>
+</div>
+
+<div class="card">
+  <h3>Student Submissions</h3>
+  <div id="submissionList"></div>
+</div>
+
+<div class="card">
+  <h3>Admin Controls</h3>
+  <button onclick="deleteAllProjects()" style="background:#e74c3c;color:white">
+    Delete All Projects
+  </button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

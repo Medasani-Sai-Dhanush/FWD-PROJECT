@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Student – Project Workspace</h2>
+
+<div class="card">
+  <h3>Assigned Project</h3>
+  <p id="projectInfo">Project details will appear here.</p>
+</div>
+
+<div class="card">
+  <h3>Tasks / Milestones</h3>
+  <input id="taskInput" placeholder="Enter task">
+  <button onclick="addTask()">Add Task</button>
+  <ul id="taskList"></ul>
+</div>
+
+<div class="card">
+  <h3>Progress</h3>
+  <div class="progress-container">
+    <div id="progressBar">0%</div>
+  </div>
+</div>
+
+<div class="card">
+  <h3>Final Submission</h3>
+  <textarea id="submission" placeholder="Report / GitHub / Drive link"></textarea>
+  <button onclick="submitWork()">Submit Project</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
